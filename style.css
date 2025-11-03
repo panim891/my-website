@@ -1,0 +1,364 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: "Poppins", sans-serif;
+}
+
+body { 
+     font-family: 'Courier New', Courier, monospace;
+     background-color:lemonchiffon;
+     margin: 0;
+     padding: 0;
+     scroll-behavior: smooth;
+}
+
+h2 {
+     color: #4a148c;
+     text-align: center;
+     border-bottom: 3px solid #e91e63;
+     padding-bottom: 8px;
+     width: fit-content;
+     margin: 30px auto;
+}
+
+header {
+     background-color:blue;
+     color: rgb(255, 255, 255);
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     font-size: 17px;
+     text-align:right;
+     padding:15px 40px;
+     position: sticky;
+     top: 0;
+     z-index: 1000;
+     box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+header img {
+     width: 50px;
+     height:35px;
+     float: left;
+     border-radius: 50%;
+} 
+
+header h1 {
+     margin:0 15px;
+     float: left;
+     font-size: 20px;
+     letter-spacing: 1px;
+}
+
+nav a {
+     color: white;
+     text-decoration: none;
+     margin:  10px;
+     font-weight: 600; 
+     border: 2px solid whitesmoke;
+     border-radius: 15px;
+     background-color:rgb(11, 184, 25);
+     padding: 7px;
+     transition: 0.3s;
+}
+
+nav a:hover {
+     background-color: white;
+     color: #e91e63;
+     text-decoration: underline;
+     transform:scale(1.1) ;
+}
+
+.scroll-section {
+     width: 100%;
+     overflow: hidden;
+     background: #f5f8fa;
+     border: 1px solid #ccc;
+}
+
+.scroll-content {
+     display: flex;
+     gap: 20px;
+     padding: 20px;
+     transition: transform 10s linear;
+}
+
+.scroll-section:hover .scroll-content {
+  transform: translateX(-50%);
+}
+
+
+#home {
+     background: url('bg.jpg') center/cover no-repeat;
+     height: 400px;
+     color:darkslategray;
+     text-align: center;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     flex-direction: column;
+}
+
+#home h2 {
+     background-color: rgba(0,0,0,0.6);
+     padding: 15px 30px;
+     border-radius: 10px;
+     color: #fff;
+}
+
+#home p {
+     font-size: 18px;
+     width: 60%;
+     margin-top: 10px;
+     background-color: rgba(0,0,0,0.4);
+     padding: 10px;
+     border-radius: 10px;
+     font-weight: bold;
+     background-color: #e74c3c;
+}
+
+.form-section {
+  background: #f4f7fa;
+  padding: 50px 0;
+}
+
+.container {
+  max-width: 800px;
+  background: #fff;
+  padding: 30px 40px;
+  margin: 0 auto;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 40px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+textarea {
+  resize: none;
+  height: 70px;
+}
+
+.radio-group {
+  display: flex;
+  justify-content: space-between;
+}
+
+.button1 {
+  text-align: center;
+  margin-top: 30px;
+}
+
+button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button[type="submit"] {
+  background-color: #007bff;
+  color: white;
+}
+
+button[type="reset"] {
+  background-color: #dc3545;
+  color: white;
+  margin-left: 10px;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+#services {
+     background-color: #f3e5f5;
+     padding: 40px 0;
+     text-align: center;
+}
+
+.service-container {
+     display: flex;
+     justify-content: center;
+     gap: 25px;
+     flex-wrap: wrap;
+}
+
+.service-card {
+     background-color:lightgrey;
+     width: 250px;
+     padding: 20px;
+     border-radius: 15px;
+     box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+     transition: 0.3s;
+}
+
+.service-card:hover {
+     transform: translateY(-10px);
+     box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+#doctors {
+     background-color: #e0ffeac0;
+     padding: 40px 0;
+     text-align: center;
+}
+
+.doctor-container {
+     display: flex;
+     justify-content: center;
+     gap: 25px;
+     flex-wrap: wrap;
+}
+
+.doctor-card {
+     background-color: white;
+     border-radius: 10px;
+     padding: 20px;
+     width: 220px;
+     box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+     transition: 0.3s;
+}
+
+.doctor-card:hover {
+     transform: scale(1.05);
+}
+
+.doctor-card img {
+     width: 100px;
+     height: 100px;
+     border-radius: 50%;
+}
+
+section {
+     padding: 40px;
+     text-align: center;
+}
+
+/* For tablets and smaller screens */
+@media (max-width: 900px) {
+     header {
+        flex-direction: column;
+        text-align: center;
+     }
+
+     nav {
+        justify-content: center;
+     }
+
+     .form-grid {
+        grid-template-columns: 1fr;
+     }
+
+     .full-width {
+        grid-column: span 1;
+     }
+
+     .service-container {
+        flex-direction: column;
+        align-items: center;
+     }
+}
+
+/* For mobile phones  */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 20px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  #home, #services, #doctors, #contact {
+    padding: 40px 5%;
+  }
+
+  .container {
+    padding: 20px;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}  
+
+
+footer {
+     background: url('') center/cover no-repeat;
+     text-align: center;
+     background-color:black;
+     color: white; 
+     padding: 10px 0; 
+     margin-top: 30px; 
+
+}
+
+footer .icons i {
+     margin: 0 10px;
+     cursor: pointer;
+     transition: 0.3s;
+}
+
+footer .icons i:hover {
+     color: #e91e63;
+}
+
+.scroll.content a {
+  text-decoration: none;
+  color: black;
+  padding: 10px 15px;
+  display: inline-block;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 5px;
+}
+
+/* Hover effect */
+.scroll.content a:hover {
+  background-color: #f0f0f0;
+}
+
+/* Active (selected) link */
+.scroll.content a.active {
+  background-color: #007bff;
+  color: white;
+}
