@@ -1,0 +1,67 @@
+body { 
+    font-family: Arial, sans-serif; 
+    background:#f4f7fb;
+     margin:0; 
+     padding:20px; 
+}
+.container {
+     max-width:1000px; 
+     margin:0 auto; 
+     background:#fff; 
+     padding:20px; 
+     border-radius:8px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+h2 { 
+    color:#0b3d91;
+    margin-top:0;
+}
+.login-box, .form-box { 
+    max-width:400px; 
+    margin:40px auto; 
+    padding:20px; 
+    background:#fff; 
+    border-radius:8px; 
+    box-shadow:0 2px 8px rgba(0,0,0,0.06); 
+}
+input[type="text"], input[type="password"], 
+input[type="number"], input[type="date"], 
+input[type="time"], select {
+  width:100%; 
+  padding:8px;
+   margin:6px 0 12px 0; 
+   border:1px solid #ccc; 
+   border-radius:4px;
+}
+button, .btn { 
+    display:inline-block; 
+    padding:8px 12px; 
+    border-radius:6px; 
+    text-decoration:none; 
+    border:none; 
+    background:#007bff; 
+    color:#fff; 
+    cursor:pointer; 
+}
+.top-actions {
+     display:flex; 
+     justify-content:space-between; 
+     align-items:center; 
+     margin-bottom:10px; 
+}
+.data-table { 
+    width:100%; 
+    border-collapse:collapse; 
+}
+.data-table th, .data-table td { 
+    padding:8px; 
+    text-align:left; 
+    border-bottom:1px solid #eee; 
+}
+.error { 
+    background:#ffe6e6; 
+    color:#cc0000; 
+    padding:8px; 
+    border-radius:4px;
+    margin-bottom:10px; 
+}
